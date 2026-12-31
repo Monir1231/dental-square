@@ -1,0 +1,347 @@
+{
+  "blog": [
+    {
+      "body": [
+        "Inside every tooth is soft tissue called pulp, which contains nerves and blood vessels. When decay or injury reaches this inner tissue, the tooth can become painful or infected.",
+        "Signs that deserve a dental assessment include sensitivity to hot or cold that lingers, pain while biting, throbbing pain that disturbs sleep, swelling, or a small pimple-like bump on the gum near a tooth.",
+        "Root canal care aims to remove infected tissue from inside the tooth, clean and shape the canals, and seal them so the natural tooth can be kept. Whether it is suitable depends on examination and, where needed, an X-ray.",
+        "This article is demo content for the website concept and general information only. If you have tooth pain, please contact Dental Square on WhatsApp for guidance."
+      ],
+      "category": "Endodontics",
+      "excerpt": "Lingering sensitivity, pain while biting, or a pimple on the gum can be signs that the inside of a tooth needs assessment.",
+      "id": "root-canal-pain-signs",
+      "image": "detail",
+      "title": "Root Canal Care: Signs Your Tooth May Need Attention"
+    },
+    {
+      "body": [
+        "Plaque is a soft film of bacteria that forms on teeth every day. If it is not removed well, it hardens into tartar near the gum line and irritates the gums.",
+        "Early gum inflammation often shows as bleeding while brushing, swollen gums, or persistent bad breath. Caught early, it is usually manageable with professional cleaning and better daily habits.",
+        "Brush twice a day with fluoride toothpaste, clean between your teeth daily, and do not ignore bleeding gums. Your dentist can advise the right gum treatment for you.",
+        "This article is demo content for the website concept and general information only. For personal advice, please message the clinic on WhatsApp."
+      ],
+      "category": "Gum Health",
+      "excerpt": "Bleeding while brushing is common, but it is a sign your gums need attention, not harder brushing.",
+      "id": "bleeding-gums",
+      "image": "heroRight",
+      "title": "Bleeding Gums: Why It Happens and What Helps"
+    },
+    {
+      "body": [
+        "Tooth decay often starts silently. A dark spot, roughness, food getting stuck, or sensitivity to sweets can be early signs.",
+        "When decay is small, the dentist can clean it out and restore the tooth with a filling in a straightforward visit.",
+        "If decay reaches the inner pulp, pain increases and root canal treatment or extraction may be needed. Early checkups keep treatment simpler.",
+        "This article is demo content for the website concept and general information only. Book a checkup on WhatsApp if you notice these signs."
+      ],
+      "category": "Preventive Care",
+      "excerpt": "A small cavity usually needs only a filling. Waiting can turn it into pain and bigger treatment.",
+      "id": "cavity-early-treatment",
+      "image": "reception",
+      "title": "Small Cavity, Simple Fix: Treat Decay Early"
+    }
+  ],
+  "clinic": {
+    "address": "Ranavola Main Road, Sector #10, Uttara, Dhaka-1230",
+    "area": "Uttara Sector 10, Dhaka",
+    "doctorPhoneDisplay": "01878-629131",
+    "doctorPhoneHref": "tel:+8801878629131",
+    "facebook": "https://www.facebook.com/permalink.php?story_fbid=pfbid0jn3aHwNvxaSu8dHnSDYFh7ctyxemiqA3nTSZQXnVimWykZYpzcuqVvenyLLMVaP4l&id=61591770332683",
+    "focus": [
+      "Root canal treatment",
+      "Cavity and gum treatment",
+      "Main doctor with two BDS doctors",
+      "WhatsApp appointment booking"
+    ],
+    "hoursNote": "Clinic appointment hours are everyday 10:00 AM–2:00 PM & 4:00–10:00 PM from Dental Square posts. Listed doctor chamber days are from clinic posts — please confirm today's chamber time on WhatsApp before visiting.",
+    "mapDirections": "https://www.google.com/maps/dir/?api=1&destination=Dental%20Square%2C%20Ranavola%20Main%20Road%2C%20Sector%2010%2C%20Uttara%2C%20Dhaka-1230",
+    "mapEmbed": "https://www.google.com/maps?q=Dental%20Square%2C%20Ranavola%20Main%20Road%2C%20Sector%2010%2C%20Uttara%2C%20Dhaka-1230&output=embed",
+    "mapOpen": "https://www.google.com/maps/search/?api=1&query=Dental%20Square%2C%20Ranavola%20Main%20Road%2C%20Sector%2010%2C%20Uttara%2C%20Dhaka-1230",
+    "name": "Dental Square",
+    "phoneDisplay": "01671-500735",
+    "phoneHref": "tel:+8801671500735",
+    "secondWhatsappDisplay": "01601-637871",
+    "secondWhatsappHref": "https://wa.me/8801601637871",
+    "tagline": "Gentle, complete dental care in Uttara Sector 10",
+    "whatsappNumber": "8801671500735"
+  },
+  "doctors": [
+    {
+      "bio": "Dr. Md. Shah Imran is the main doctor at Dental Square, Ranavola Main Road, Sector #10, Uttara. Clinic posts list appointment hours everyday 10:00 AM–2:00 PM & 4:00–10:00 PM. Book on WhatsApp and the clinic will confirm his chamber time and your serial.",
+      "credentials": "",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "facebook": "https://web.facebook.com/md.shah.imran.125227",
+      "focusAreas": [
+        "All types of dental treatment",
+        "Dental checkup & consultation",
+        "Root canal, cavity & gum care"
+      ],
+      "id": "md-shah-imran",
+      "image": "doctorShahImran",
+      "main": true,
+      "name": "Dr. Md. Shah Imran",
+      "role": "Main Doctor",
+      "schedule": "Everyday · 10:00 AM–2:00 PM & 4:00–10:00 PM",
+      "scheduleNote": "Clinic appointment hours from Dental Square posts — please confirm Dr. Shah Imran's chamber time on WhatsApp."
+    },
+    {
+      "bio": "Dr. Jannatul Ferdous, BDS (DU), sits at Dental Square, Uttara Sector 10 on Sunday, Wednesday and Thursday evenings. Book her chamber on WhatsApp and the clinic will confirm your serial.",
+      "credentials": "BDS (DU)",
+      "days": [
+        0,
+        3,
+        4
+      ],
+      "focusAreas": [
+        "Root canal treatment",
+        "Cavity treatment",
+        "General dental care"
+      ],
+      "id": "jannatul-ferdous",
+      "image": "doctorJannatul",
+      "name": "Dr. Jannatul Ferdous",
+      "role": "Dental Surgeon",
+      "schedule": "Sunday, Wednesday & Thursday · 5:00–8:00 PM",
+      "scheduleNote": "Chamber days from clinic posts — please confirm on WhatsApp."
+    },
+    {
+      "bio": "Dr. Rubaya Chaklader, BDS (SSMCH), sits at Dental Square, Uttara Sector 10 on Friday and Saturday evenings — helpful for patients who cannot visit on working days. Book on WhatsApp to confirm your serial.",
+      "credentials": "BDS (SSMCH)",
+      "days": [
+        5,
+        6
+      ],
+      "focusAreas": [
+        "Gum treatment",
+        "Cavity treatment",
+        "General dental care"
+      ],
+      "id": "rubaya-chaklader",
+      "image": "doctorRubaya",
+      "name": "Dr. Rubaya Chaklader",
+      "role": "Dental Surgeon",
+      "schedule": "Friday & Saturday · 5:00–8:00 PM",
+      "scheduleNote": "Chamber days from clinic posts — please confirm on WhatsApp."
+    }
+  ],
+  "faqs": [
+    {
+      "a": "Dental Square is at Ranavola Main Road, Sector #10, Uttara, Dhaka-1230. Use the Get Directions button on this page or confirm the exact spot on WhatsApp before visiting.",
+      "q": "Where is Dental Square located?"
+    },
+    {
+      "a": "Dr. Md. Shah Imran is the main doctor at Dental Square. Clinic appointment hours are everyday 10:00 AM–2:00 PM & 4:00–10:00 PM. Dr. Jannatul Ferdous sits Sunday, Wednesday and Thursday, 5:00–8:00 PM, and Dr. Rubaya Chaklader sits Friday and Saturday, 5:00–8:00 PM. Please confirm today's chamber time on WhatsApp.",
+      "q": "When do the doctors sit?"
+    },
+    {
+      "a": "Use the appointment form on this website or message WhatsApp 01671-500735 with your name, problem and preferred doctor. The clinic confirms your serial on WhatsApp.",
+      "q": "How do I book an appointment?"
+    },
+    {
+      "a": "Clinic posts mention all types of dental treatment, including root canal treatment and cavity/gum treatment. Services marked demo/to-confirm on this concept site should be confirmed with the clinic.",
+      "q": "What treatments are available?"
+    },
+    {
+      "a": "Yes — clinic appointment hours are everyday 10:00 AM–2:00 PM & 4:00–10:00 PM, and Dr. Rubaya Chaklader's listed chamber days are Friday and Saturday, 5:00–8:00 PM. Please confirm on WhatsApp before coming.",
+      "q": "Is the clinic open on Friday?"
+    },
+    {
+      "a": "Yes. Call 01671-500735, or Dr. Jannatul Ferdous at 01878-629131. WhatsApp is usually easier for booking a serial.",
+      "q": "Can I call instead of WhatsApp?"
+    }
+  ],
+  "gallery": [
+    {
+      "caption": "Treatment room concept",
+      "image": "hero"
+    },
+    {
+      "caption": "Doctor team concept",
+      "image": "doctors"
+    },
+    {
+      "caption": "Reception concept",
+      "image": "reception"
+    },
+    {
+      "caption": "Dental unit concept",
+      "image": "detail"
+    },
+    {
+      "caption": "Waiting corner concept",
+      "image": "heroLeft"
+    },
+    {
+      "caption": "Chamber concept",
+      "image": "heroRight"
+    },
+    {
+      "caption": "Reception detail concept",
+      "image": "receptionLeft"
+    },
+    {
+      "caption": "Instrument detail concept",
+      "image": "detailBottom"
+    }
+  ],
+  "services": [
+    {
+      "body": [
+        "Root canal treatment removes infected or inflamed tissue from inside the tooth, cleans and shapes the canals, and seals them so the natural tooth can be kept.",
+        "Lingering sensitivity to hot or cold, pain while biting, swelling or a small bump on the gum can be signs the inner tissue needs assessment.",
+        "Suitability depends on examination and, where needed, an X-ray. Message Dental Square on WhatsApp to describe your pain and book a chamber visit."
+      ],
+      "icon": "ShieldCheck",
+      "id": "root-canal-treatment",
+      "image": "serviceRootCanal",
+      "imageAlt": "Root canal treatment illustration — molar cross-section showing pulp chamber and root canals with an endodontic file",
+      "name": "Root Canal Treatment",
+      "short": "Save a painful or infected tooth instead of removing it.",
+      "verified": true
+    },
+    {
+      "body": [
+        "A cavity is decay that weakens the tooth. Treating it early usually means a smaller filling and less chance of pain or root canal treatment later.",
+        "The dentist removes the decayed part, cleans the area and restores the shape of the tooth with filling material.",
+        "If you notice a dark spot, food getting stuck, or sensitivity to sweets, book a checkup on WhatsApp."
+      ],
+      "icon": "Sparkles",
+      "id": "cavity-treatment-filling",
+      "image": "serviceFilling",
+      "imageAlt": "Cavity treatment and filling illustration — molar with a filled cavity and composite applicator",
+      "name": "Cavity Treatment & Filling",
+      "short": "Clean out decay and restore the tooth with a filling.",
+      "verified": true
+    },
+    {
+      "body": [
+        "Bleeding while brushing, swollen gums and persistent bad breath often start with plaque and tartar building up near the gum line.",
+        "Gum treatment focuses on removing the cause, calming inflammation and guiding daily cleaning habits at home.",
+        "Early gum problems are usually easier to manage — do not ignore bleeding gums. Confirm a chamber time on WhatsApp."
+      ],
+      "icon": "HeartHandshake",
+      "id": "gum-treatment",
+      "image": "serviceGum",
+      "imageAlt": "Gum treatment illustration — healthy teeth in a pink gum arch",
+      "name": "Gum Treatment",
+      "short": "Care for bleeding, swollen or receding gums.",
+      "verified": true
+    },
+    {
+      "body": [
+        "A dental checkup looks at your teeth, gums and existing fillings, and helps catch cavities or gum problems before they become painful.",
+        "You can discuss pain, sensitivity, broken teeth or treatment options and get a clear next step.",
+        "Dental Square provides all types of dental treatment in Uttara Sector 10 — book your checkup on WhatsApp."
+      ],
+      "icon": "Stethoscope",
+      "id": "dental-checkup-consultation",
+      "image": "serviceCheckup",
+      "imageAlt": "Dental checkup illustration — dental mirror and probe examining a molar",
+      "name": "Dental Checkup & Consultation",
+      "short": "A complete check of teeth and gums with clear guidance.",
+      "verified": true
+    },
+    {
+      "body": [
+        "Scaling removes hardened tartar that brushing cannot remove, especially near the gum line. Polishing smooths the tooth surface afterwards.",
+        "Regular professional cleaning supports gum health and fresher breath.",
+        "This service is shown as a demo/to-confirm item for this concept website — please confirm availability with the clinic on WhatsApp."
+      ],
+      "icon": "BadgeCheck",
+      "id": "scaling-polishing",
+      "image": "serviceScaling",
+      "imageAlt": "Scaling and polishing illustration — ultrasonic scaler cleaning a polished molar",
+      "name": "Scaling & Polishing",
+      "short": "Professional cleaning to remove tartar and surface stains.",
+      "verified": false
+    },
+    {
+      "body": [
+        "A child's dental visit can be short and friendly: counting teeth, checking for early cavities and talking with parents about brushing and food habits.",
+        "Early visits help children feel calm about dental care and catch small problems early.",
+        "This service is shown as a demo/to-confirm item for this concept website — please confirm availability with the clinic on WhatsApp."
+      ],
+      "icon": "Baby",
+      "id": "children-dental-care",
+      "image": "serviceChildren",
+      "imageAlt": "Children dental care illustration — smiling tooth with colourful toothbrushes and a rainbow",
+      "name": "Children Dental Care",
+      "short": "Gentle checkups and cavity care for young patients.",
+      "verified": false
+    },
+    {
+      "body": [
+        "Cosmetic dentistry can address stained, chipped or uneven teeth after a proper examination of teeth and gum health.",
+        "The right option depends on the cause, so assessment comes before any cosmetic plan.",
+        "This service is shown as a demo/to-confirm item for this concept website — please confirm availability with the clinic on WhatsApp."
+      ],
+      "icon": "Sparkles",
+      "id": "cosmetic-dentistry",
+      "image": "serviceCosmetic",
+      "imageAlt": "Cosmetic dentistry illustration — sparkling molar beside a veneer shade guide fan",
+      "name": "Cosmetic Dentistry",
+      "short": "Improve the look of your smile, planned step by step.",
+      "verified": false
+    },
+    {
+      "body": [
+        "Extraction is considered when a tooth is too damaged by decay, fracture or infection to be restored safely.",
+        "After removal, the dentist explains healing, food and medicine guidance, and replacement options if needed.",
+        "This service is shown as a demo/to-confirm item for this concept website — please confirm availability with the clinic on WhatsApp."
+      ],
+      "icon": "ShieldCheck",
+      "id": "tooth-extraction",
+      "image": "serviceExtraction",
+      "imageAlt": "Tooth extraction illustration — extraction forceps gently lifting a molar from the gum",
+      "name": "Tooth Extraction",
+      "short": "Safe removal when a tooth cannot be saved.",
+      "verified": false
+    }
+  ],
+  "technology": [
+    {
+      "icon": "ShieldCheck",
+      "text": "Instrument sterilization and clean-chamber practice for every patient. Demo/to-confirm item.",
+      "title": "Sterilization First"
+    },
+    {
+      "icon": "Sparkles",
+      "text": "A modern dental chair and unit for comfortable treatment. Demo/to-confirm item.",
+      "title": "Modern Dental Unit"
+    },
+    {
+      "icon": "Stethoscope",
+      "text": "Treatment planning after examination, with X-ray advice where needed. Demo/to-confirm item.",
+      "title": "Examination-Led Planning"
+    }
+  ],
+  "whyChoose": [
+    {
+      "icon": "GraduationCap",
+      "text": "Led by main doctor Dr. Md. Shah Imran, with Dr. Jannatul Ferdous, BDS (DU) and Dr. Rubaya Chaklader, BDS (SSMCH).",
+      "title": "Main Doctor Led Team"
+    },
+    {
+      "icon": "CalendarCheck",
+      "text": "Appointment hours everyday 10:00 AM–2:00 PM & 4:00–10:00 PM, with listed evening chambers on doctor days.",
+      "title": "Everyday Appointments"
+    },
+    {
+      "icon": "MessageCircle",
+      "text": "Book your serial directly on WhatsApp at 01671-500735 and confirm before visiting.",
+      "title": "WhatsApp Booking"
+    },
+    {
+      "icon": "MapPin",
+      "text": "On Ranavola Main Road, Sector #10 — easy to reach for Uttara patients.",
+      "title": "Uttara Sector 10"
+    }
+  ]
+}

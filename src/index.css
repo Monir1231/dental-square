@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-950: #04291d;
+  --color-forest-900: #063f2e;
+  --color-forest-800: #0a5138;
+  --color-emerald-700: #0a7a55;
+  --color-emerald-600: #0e9468;
+  --color-lime-500: #8fce2e;
+  --color-lime-400: #b7e04a;
+  --color-lime-300: #d3ef8f;
+  --color-mint-100: #e6f4e4;
+  --color-mint-50: #f2f8ec;
+  --color-cream-50: #fbfaf3;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+html, body { overflow-x: hidden; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--color-cream-50);
+  color: #123128;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+#root { overflow-x: clip; }
+::selection { background: #b7e04a; color: #063f2e; }
+input, select, textarea { font: inherit; }
+.tile-bg {
+  background-image:
+    linear-gradient(45deg, rgba(183,224,74,.05) 25%, transparent 25%, transparent 75%, rgba(183,224,74,.05) 75%),
+    linear-gradient(45deg, rgba(10,122,85,.045) 25%, transparent 25%, transparent 75%, rgba(10,122,85,.045) 75%);
+  background-size: 44px 44px;
+  background-position: 0 0, 22px 22px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+:focus-visible { outline: 3px solid #0a7a55; outline-offset: 2px; border-radius: 6px; }
+@media (max-width: 380px) { body { font-size: 15.5px; } }
