@@ -176,59 +176,39 @@ function SquareMotif({ className = '' }) {
 
 function Hero({ onBook }) {
   return (
-    <section className="relative overflow-hidden bg-[linear-gradient(135deg,#03231a_0%,#063f2e_42%,#0a6b4a_78%,#0e9468_100%)]">
-      <div aria-hidden="true" className="pointer-events-none absolute -right-32 -top-40 h-[34rem] w-[34rem] rounded-full bg-lime-400/25 blur-3xl" />
-      <div aria-hidden="true" className="pointer-events-none absolute -left-40 bottom-0 h-[26rem] w-[26rem] rounded-full bg-emerald-600/30 blur-3xl" />
-      <SquareMotif />
-      <div className="relative mx-auto grid max-w-[1280px] items-center gap-8 px-4 pb-14 pt-6 sm:px-6 lg:grid-cols-[44%_56%] lg:gap-10 lg:py-16">
-        <motion.div initial={{ scale: 0.98 }} animate={{ scale: 1 }} transition={{ duration: 0.7 }} className="order-1 lg:order-2">
-          <div className="relative mx-auto max-w-[620px]">
-            <span aria-hidden="true" className="absolute -left-3 -top-3 h-24 w-24 rotate-12 rounded-[1.8rem] border-[3px] border-lime-400/70 sm:-left-5 sm:-top-5" />
-            <span aria-hidden="true" className="absolute -bottom-3 -right-3 h-28 w-28 -rotate-6 rounded-[2rem] border-[3px] border-white/25 sm:-bottom-5 sm:-right-5" />
-            <div className="relative overflow-hidden rounded-t-[9rem] rounded-b-[2rem] bg-[radial-gradient(circle_at_50%_18%,#d3ef8f_0%,#7fc98a_34%,#0e9468_68%,#063f2e_100%)] shadow-2xl shadow-black/40 ring-4 ring-lime-400/60">
-              <span aria-hidden="true" className="absolute left-6 top-16 h-16 w-16 rotate-12 rounded-2xl border-2 border-white/35" />
-              <span aria-hidden="true" className="absolute right-7 top-28 h-10 w-10 -rotate-12 rounded-xl border-2 border-white/30" />
-              <span aria-hidden="true" className="absolute bottom-24 left-5 h-9 w-9 rotate-45 rounded-lg bg-white/15" />
-              <img src={images.heroMainDoctor} alt="Dr. Md. Shah Imran, main doctor at Dental Square, Uttara"
-                width="796" height="1039" loading="eager" fetchPriority="high" decoding="sync"
-                className="relative mx-auto h-[440px] w-full object-contain object-bottom drop-shadow-2xl sm:h-[560px] lg:h-[680px]" />
-              <p className="absolute bottom-4 left-4 rounded-xl bg-forest-950/90 px-4 py-2.5 text-sm font-bold text-white shadow-lg backdrop-blur">
-                Dr. Md. Shah Imran <span className="font-semibold text-lime-300">· Main Doctor</span>
-              </p>
-            </div>
-          </div>
-        </motion.div>
-        <motion.div initial={{ y: 24 }} animate={{ y: 0 }} transition={{ duration: 0.7, delay: 0.1 }}
-          className="order-2 flex flex-col justify-center lg:order-1">
-          <p className="inline-flex w-fit items-center gap-2 rounded-lg bg-white/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.16em] text-lime-300 ring-1 ring-white/20 backdrop-blur">
-            <HeartHandshake className="h-4 w-4" /> Uttara Sector 10 · Everyday Appointments
+    <section className="bg-cream-50">
+      <div className="mx-auto grid max-w-[1280px] items-center gap-9 px-4 py-10 sm:px-6 lg:grid-cols-[1fr_1.05fr] lg:gap-14 lg:py-16">
+        <div className="lg:py-10">
+          <p className="inline-flex items-center gap-2 text-sm font-bold text-emerald-700">
+            <MapPin className="h-4 w-4" /> {clinic.area}
           </p>
-          <h1 className="mt-5 font-display text-[2.65rem] font-bold leading-[1.04] text-white sm:text-6xl xl:text-7xl">
-            Your smile, <span className="text-lime-300">squared away</span> in Uttara.
+          <h1 className="mt-5 max-w-[12ch] font-display text-5xl leading-[0.98] tracking-tight text-forest-950 sm:text-7xl lg:text-8xl">
+            Dental care, <span className="italic text-emerald-700">close to home.</span>
           </h1>
-          <p className="mt-5 max-w-xl text-lg leading-relaxed text-mint-100/90">
-            Dental Square provides root canal, cavity and gum treatment on Ranavola Main Road, Sector #10 — led by main doctor Dr. Md. Shah Imran, with Dr. Jannatul Ferdous, BDS (DU) and Dr. Rubaya Chaklader, BDS (SSMCH).
+          <p className="mt-6 max-w-md text-lg leading-relaxed text-forest-900/80">
+            Visit Dental Square for routine checkups, fillings, gum care and root canal treatment on Ranavola Main Road.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
-            <button onClick={() => onBook()} className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-lime-400 px-6 py-3 text-sm font-bold text-forest-950 shadow-lg shadow-lime-400/30 transition hover:bg-lime-300 active:scale-[0.98]"><CalendarCheck className="h-4 w-4" />Book Appointment</button>
-            <a href={waGeneral} target="_blank" rel="noreferrer" className={btnWa}><MessageCircle className="h-4 w-4" />WhatsApp Booking</a>
-            <a href={clinic.phoneHref} className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border-2 border-white/40 bg-white/10 px-6 py-3 text-sm font-bold text-white backdrop-blur transition hover:border-lime-300 hover:text-lime-300 active:scale-[0.98]"><Phone className="h-4 w-4" />{clinic.phoneDisplay}</a>
+            <button onClick={() => onBook()} className={btnPrimary}>
+              <CalendarCheck className="h-4 w-4" /> Book Appointment
+            </button>
+            <a href={clinic.phoneHref} className={btnGhost}>
+              <Phone className="h-4 w-4" /> {clinic.phoneDisplay}
+            </a>
           </div>
-          <div className="mt-8 grid max-w-xl grid-cols-1 gap-3 sm:grid-cols-2">
-            {[
-              { icon: Stethoscope, t: 'Dr. Md. Shah Imran', s: 'Main Doctor · Everyday 10 AM–2 PM & 4–10 PM' },
-              { icon: GraduationCap, t: 'Dr. Jannatul Ferdous', s: 'BDS (DU) · Sun, Wed, Thu 5–8 PM' },
-              { icon: GraduationCap, t: 'Dr. Rubaya Chaklader', s: 'BDS (SSMCH) · Fri, Sat 5–8 PM' },
-              { icon: MapPin, t: 'Sector #10, Uttara', s: 'Ranavola Main Road, Dhaka-1230' },
-            ].map((c) => (
-              <div key={c.t} className="rounded-xl bg-white/10 p-4 ring-1 ring-white/15 backdrop-blur">
-                <c.icon className="h-5 w-5 text-lime-300" />
-                <p className="mt-2 text-sm font-bold text-white">{c.t}</p>
-                <p className="text-xs text-mint-100/80">{c.s}</p>
-              </div>
-            ))}
-          </div>
-        </motion.div>
+          <p className="mt-8 flex items-start gap-2 border-t border-forest-900/15 pt-5 text-sm font-medium text-forest-900">
+            <Clock className="h-5 w-5 shrink-0 text-emerald-700" /> Open daily, 10 AM–2 PM and 4–10 PM
+          </p>
+        </div>
+        <figure className="relative isolate overflow-hidden rounded-t-[5rem] rounded-b-2xl bg-[radial-gradient(ellipse_at_top,#e7f4d4,#b8d7c1_55%,#79aa90)] sm:rounded-t-[9rem]">
+          <div className="absolute inset-5 rounded-t-[4rem] rounded-b-xl border border-white/65 sm:rounded-t-[8rem]" aria-hidden="true" />
+          <img src={images.heroMainDoctor} alt="Dr. Md. Shah Imran" width="796" height="1039" fetchPriority="high"
+            className="relative mx-auto h-[380px] w-full object-contain object-bottom sm:h-[510px] lg:h-[580px]" />
+          <figcaption className="absolute inset-x-4 bottom-4 rounded-xl bg-forest-950 px-5 py-3 text-white sm:inset-x-auto">
+            <span className="block font-bold">Dr. Md. Shah Imran</span>
+            <span className="text-sm text-mint-100">Lead dentist at Dental Square</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
   )
